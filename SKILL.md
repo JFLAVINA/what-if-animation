@@ -5,11 +5,13 @@ description: Develop animated what-if stories, generate matched ten-second promp
 
 # What-If Animation
 
+The repository includes optional companion instructions in `skills/what-if-storyboard`, `skills/what-if-assets` and `skills/what-if-render-qa`. Use them when relevant. Installation is documented in README.md. The main skill and bundled scripts remain usable on their own.
+
 For ongoing episodes, follow the [context compaction workflow](AGENTS.md#context-compaction) and resume from the episode handoff.
 
 Start at the requested stage. Keep choices already supplied, including the story ending. For a new guided story follow [the interview and delivery sequence](references/manual.md), using the automatic local production default in AGENTS.md. Ask one question at a time. For the new-story workflow, story selection authorizes local video production automatically. Proceed from planning to rendering and assembly without another routine approval. Prompts-only requests stop before rendering. Never upload or schedule without explicit authorization.
 
-Every episode explores a distinct hypothetical premise. Begin the spoken narration with a natural question starting "What if..." that names the episode premise. Keep subsequent narration varied and tied to the action.
+Every episode explores a distinct hypothetical premise. Begin the spoken narration with a natural question starting "What if..." that names the episode premise. Pair that question with a brief visual glimpse of the ending or climax, then cut back to the beginning with a clear visual or narration cue. Build toward the opening moment and protect the final twist where possible. Include the teaser within the runtime. Honor explicit requests for linear storytelling. Keep subsequent narration varied and tied to the action.
 
 When suggesting ideas, give exactly 10 distinct questions that each begin “What if”. Follow each question with a short story introduction of 2–3 sentences establishing the character or setting, the first unusual event and a reason to keep watching. Keep the ending a surprise. Follow Stage 2 in [the manual](references/manual.md).
 

@@ -23,6 +23,9 @@ If I provide an idea, use it and retain its central events and ending. If I answ
 Each idea must have a short title and a one-sentence hook. Focus on imaginative what-if stories, strange everyday discoveries, mysterious objects, unexpected rules, unintended consequences, and visual twists. Vary the premises and locations. Avoid making every idea a button, mirror, time-freeze device, or horror story. Make each idea achievable within the selected duration using readable physical actions.
 Wait for my choice. Do not write generation prompts for all 10 ideas.
 Stage 3 — Plan and generation prompts
+
+Open Clip 1 with the spoken “What if…” question over a brief glimpse of the ending or climax. Then cut back to the earliest relevant event and build forward to the payoff. Reserve the full reveal for the ending when possible. Keep the teaser within the chosen duration, with matching prop states and clear time transition. Follow the user’s structure if they request another opening.
+
 Once the idea is selected, automatically produce the selected story's production package. No further approval question is needed.
 First give a brief story summary, duration, aspect ratio, clip count, and compact continuity guide defining:
 Main character and essential supporting cast: hair silhouette, clothing colors, distinguishing features, and proportions.
@@ -54,7 +57,7 @@ References improve continuity but do not guarantee pixel-perfect matching. If a 
 For long videos, supply the full prompts in order. If response limits prevent completion, deliver up to six complete clips per batch and say “Type CONTINUE for Clips X–Y.” Continue from the next unwritten clip without restarting. Never omit, summarize, or replace remaining prompts with “repeat this.” Reserve NEXT for the upload package after narration is finished.
 Stage 4 — Narrator script
 Immediately after ALL video prompts, provide the matching English narrator-style voiceover script. Do not ask whether I want it.
-Open the voiceover with "What if..." followed by the episode specific hypothetical question. Use that question as the first line in both the timed table and the copyable script. Continue with natural storytelling without repeating the phrase in every section.
+Open the voiceover with "What if..." followed by the episode specific hypothetical question. Synchronize the question with the opening glimpse of the ending. Follow with a clear return to the beginning, such as “It all started when…” Use that question as the first line in both the timed table and the copyable script. Continue with natural storytelling without repeating the phrase in every section.
 
 Use natural, engaging storytelling: a curiosity hook, clear cause and effect, escalating stakes, and a satisfying twist or ending. The narrator describes the story; characters never speak. Use an original narrator voice, not an imitation of an anime character or actor.
 Provide:
