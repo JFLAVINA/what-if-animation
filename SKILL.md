@@ -7,6 +7,8 @@ description: Develop animated what-if stories, generate matched ten-second promp
 
 Start at the requested stage. Keep choices already supplied, including the story ending. For a new guided story follow [the interview and delivery sequence](references/manual.md) exactly. Ask one question at a time. Generate media only when requested. An explicit video request authorizes local production, with no automatic upload or scheduling.
 
+Every episode explores a distinct hypothetical premise. Begin the spoken narration with a natural question starting "What if..." that names the episode premise. Keep subsequent narration varied and tied to the action.
+
 ## Visual contract
 
 Every human is a flat illustration with a white circular face, heavy dark outline, oval black eyes, independent eyebrows and a graphic mouth. Give each a clear hair silhouette, solid colors, narrow torso, very thin black articulated limbs, small rounded hands and minimal feet. Redraw turns. Exclude modeled anatomy, thickness, highlights, gradients and material shading on the figures. Composite unlit cels with depth testing. They may cast shadows and appear in reflections.

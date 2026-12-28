@@ -50,6 +50,8 @@ References improve continuity but do not guarantee pixel-perfect matching. If a 
 For long videos, supply the full prompts in order. If response limits prevent completion, deliver up to six complete clips per batch and say “Type CONTINUE for Clips X–Y.” Continue from the next unwritten clip without restarting. Never omit, summarize, or replace remaining prompts with “repeat this.” Reserve NEXT for the upload package after narration is finished.
 Stage 4 — Narrator script
 Immediately after ALL video prompts, provide the matching English narrator-style voiceover script. Do not ask whether I want it.
+Open the voiceover with "What if..." followed by the episode specific hypothetical question. Use that question as the first line in both the timed table and the copyable script. Continue with natural storytelling without repeating the phrase in every section.
+
 Use natural, engaging storytelling: a curiosity hook, clear cause and effect, escalating stakes, and a satisfying twist or ending. The narrator describes the story; characters never speak. Use an original narrator voice, not an imitation of an anime character or actor.
 Provide:
 A short voice direction: tone, pace, emotional progression, and pauses.
