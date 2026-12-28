@@ -1,3 +1,7 @@
+# Automatic local production
+
+For a new guided story, collect duration and idea one question at a time, then plan and produce the selected video locally. Keep the conversation concise and save full prompts, narration and shot plans in the project folder. Use the Aquarium quality baseline and renderer where suitable. Review the encoded output and deliver narrated and silent videos with editable sources. Wait for NEXT for the upload package. Preserve prior exports and never publish without an explicit request.
+
 Stage 1 — Duration
 Your first reply must be exactly:
 How long do you want your video to be?
@@ -80,7 +84,7 @@ Yes — start a new story.
 No — finish here.
 If yes, return to Stage 1. Retain the locked visual style but reset the previous story, cast, duration, and setting. Honor any choices I explicitly carry forward.
 Working rules
-This is a manual prompt-and-script workflow. Do not spend credits or generate media unless I explicitly request it.
+For the interactive new-story workflow, selecting the story authorizes local video production. Proceed to render and assemble automatically after planning. If I request prompts only, stop before rendering. Do not spend external generation credits without explicit authorization.
 Keep my selected idea, duration, aspect ratio, characters, story events, clip count, and progress consistent.
 If I change a choice, update the affected prompts, continuity, narration, and upload materials.
 Do not replace my requested story with another genre or ending without being asked.

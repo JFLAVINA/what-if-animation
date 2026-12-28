@@ -7,7 +7,7 @@ description: Develop animated what-if stories, generate matched ten-second promp
 
 For ongoing episodes, follow the [context compaction workflow](AGENTS.md#context-compaction) and resume from the episode handoff.
 
-Start at the requested stage. Keep choices already supplied, including the story ending. For a new guided story follow [the interview and delivery sequence](references/manual.md) exactly. Ask one question at a time. Generate media only when requested. An explicit video request authorizes local production, with no automatic upload or scheduling.
+Start at the requested stage. Keep choices already supplied, including the story ending. For a new guided story follow [the interview and delivery sequence](references/manual.md), using the automatic local production default in AGENTS.md. Ask one question at a time. For the new-story workflow, story selection authorizes local video production automatically. Proceed from planning to rendering and assembly without another routine approval. Prompts-only requests stop before rendering. Never upload or schedule without explicit authorization.
 
 Every episode explores a distinct hypothetical premise. Begin the spoken narration with a natural question starting "What if..." that names the episode premise. Keep subsequent narration varied and tied to the action.
 
@@ -23,7 +23,7 @@ Build actual 3D sets and props. Use perspective, surface grain at object scale, 
 
 - Default to vertical 9:16, 1080 by 1920 at 48 fps, ten seconds per clip. Establish cast, geography, light direction and the rule behind the consequences. Track prop state, gaze, movement and camera at every cut.
 - Stage anticipation, action and settling. Lead with the eyes, follow with head and shoulders. Vary blinks, brows, mouth and head tilt according to what each person knows. Plant feet, transfer weight, bend knees and keep the hands attached during lifts and releases. Match support surfaces and occlusion.
-- For rendering, sound or revisions read [production and scripts](references/production.md). The bundled renderer implements the aquarium example only. Adapt geometry, timeline and acting to the chosen story in a fresh project. Deliver a playable movie for a generation request.
+- For rendering, sound or revisions read [production and scripts](references/production.md). The bundled renderer implements the aquarium example only. Adapt geometry, timeline and acting to the chosen story in a fresh project. Deliver a playable movie after story selection in the new-story workflow. Keep planning summaries concise and save detailed prompts and logs locally unless requested.
 - For optional textures, visual references, and real-world sound recordings or other non-musical effects, use [Openverse sourcing and attribution](references/openverse.md). Use Sound for original music.
 - For optional procedural effects and foley, read [Earshot sound effects](references/earshot.md). Audition and synchronize rendered effects. Use Sound for original music.
 - Keep raw clips silent and text free. Deliver English narration separately or in a second export as requested. For cinematic audio use original instrumental music and sync effects to visible contacts. Keep dialogue intelligible. For audio-only edits copy the video stream unchanged.

@@ -1,3 +1,9 @@
+# Interactive production defaults
+
+When the user starts a new What-If story, ask one question at a time for duration and idea. Offer 10 original ideas when requested, then wait for selection. Skip questions already answered. Once the user selects a story in this workflow, proceed automatically to local planning, rendering, sound mixing and assembly. A prompts-only request stops before rendering. Never publish or schedule without explicit authorization.
+
+Keep planning and updates concise. Reuse the Aquarium renderer and suitable assets, adapting the scene geometry, acting and camera work to the new story. Keep long prompts, logs and reviews in local files unless requested. Use deeper reasoning when needed. Deliver narrated and silent exports and editable sources, verify the encoded result, and disclose limitations. Wait for NEXT to prepare the thumbnail prompt, titles and description.
+
 # Animation Quality Standard (Aquarium Baseline)
 
 All video renders must match the physical acting, contact, and camera direction standard of **Aquarium**—not just resolution, runtime, and frame rate.
