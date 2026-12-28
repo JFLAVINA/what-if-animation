@@ -1,0 +1,4 @@
+interface:
+  display_name: "What-If Animation"
+  short_description: "Create flat 2D stories in detailed 3D worlds"
+  default_prompt: "Use $what-if-animation to guide me through a new animated what-if story."

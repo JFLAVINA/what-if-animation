@@ -1,0 +1,146 @@
+[
+  {
+    "k": "waves",
+    "start": 0,
+    "level": -33,
+    "offset": 0,
+    "length": 23.6,
+    "attack": 0.38,
+    "fade": 1.4,
+    "cut": 85
+  },
+  {
+    "k": "waves",
+    "start": 21.9,
+    "level": -34,
+    "offset": 0.9,
+    "length": 21.35,
+    "attack": 1.7,
+    "fade": 1.4,
+    "cut": 85
+  },
+  {
+    "k": "waves",
+    "start": 52.46,
+    "level": -32,
+    "offset": 6.1,
+    "length": 7.54,
+    "attack": 0.38,
+    "fade": 0.09,
+    "cut": 85
+  },
+  {
+    "k": "splash",
+    "start": 7.940952380952381,
+    "level": -24,
+    "rate": 105,
+    "pan": 0.37,
+    "offset": 0.25,
+    "fade": 0.09
+  },
+  {
+    "k": "splash",
+    "start": 11.315068493150685,
+    "level": -22,
+    "rate": 73,
+    "pan": 0.31,
+    "offset": 0.25,
+    "fade": 0.09
+  },
+  {
+    "k": "splash",
+    "start": 22.937373737373736,
+    "level": -23,
+    "rate": 99,
+    "pan": -0.49,
+    "offset": 0.25,
+    "fade": 0.09
+  },
+  {
+    "k": "splash",
+    "start": 24.35267175572519,
+    "level": -26,
+    "rate": 131,
+    "pan": -0.22,
+    "offset": 0.25,
+    "fade": 0.09
+  },
+  {
+    "k": "splash",
+    "start": 58.927058823529414,
+    "level": -19,
+    "rate": 85,
+    "pan": -0.42,
+    "offset": 0.25,
+    "fade": 0.09
+  },
+  {
+    "k": "splash",
+    "start": 59.02745762711864,
+    "level": -22,
+    "rate": 118,
+    "pan": 0.54,
+    "offset": 0.25,
+    "fade": 0.09
+  },
+  {
+    "k": "rod",
+    "start": 2.98,
+    "level": -27,
+    "rate": 113,
+    "pan": 0.18,
+    "offset": 0.32,
+    "length": 1.94,
+    "fade": 0.16
+  },
+  {
+    "k": "rod",
+    "start": 5.31,
+    "level": -28,
+    "rate": 83,
+    "pan": 0.1,
+    "offset": 1.7,
+    "length": 2.51,
+    "fade": 0.18
+  },
+  {
+    "k": "rod",
+    "start": 10.03,
+    "level": -30,
+    "rate": 93,
+    "pan": 0.12,
+    "offset": 2.05,
+    "length": 1.27,
+    "fade": 0.19
+  },
+  {
+    "k": "net",
+    "start": 49.96,
+    "level": -29,
+    "rate": 119,
+    "pan": 0.38,
+    "offset": 0.12,
+    "length": 2.52,
+    "fade": 0.21
+  },
+  {
+    "k": "net",
+    "start": 55.04,
+    "level": -27,
+    "rate": 83,
+    "pan": -0.14,
+    "offset": 0.12,
+    "length": 3.58,
+    "fade": 0.37
+  },
+  {
+    "k": "net",
+    "start": 56.53,
+    "level": -23,
+    "rate": 64,
+    "pan": 0.19,
+    "offset": 0.05,
+    "length": 3.45,
+    "fade": 0.13
+  }
+]
