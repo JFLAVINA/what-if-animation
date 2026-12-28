@@ -2,6 +2,8 @@
 
 Use a fresh working directory for each version. Run scripts by their absolute paths from that directory. Install the packages listed in scripts/requirements.txt in a project environment. FFmpeg and FFprobe must be on PATH. The sample renderer needs a desktop OpenGL 3.3 context. Input recordings are supplied separately.
 
+For local production, adapt the existing aquarium renderer to the selected story. Composite unlit character cels with correct depth. Keep the user’s selected story, duration and format.
+
 ## Aquarium example
 
 Run python aquarium.py to inspect preview.jpg. Run python aquarium.py render for six ten-second MP4s, or python aquarium.py render 0 for only the first clip. Indices are zero based. This writes fixed filenames, so keep older versions elsewhere. The sample uses references/aquarium-narration.txt for the narrator script.

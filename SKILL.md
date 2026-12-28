@@ -5,9 +5,13 @@ description: Develop animated what-if stories, generate matched ten-second promp
 
 # What-If Animation
 
+For ongoing episodes, follow the [context compaction workflow](AGENTS.md#context-compaction) and resume from the episode handoff.
+
 Start at the requested stage. Keep choices already supplied, including the story ending. For a new guided story follow [the interview and delivery sequence](references/manual.md) exactly. Ask one question at a time. Generate media only when requested. An explicit video request authorizes local production, with no automatic upload or scheduling.
 
 Every episode explores a distinct hypothetical premise. Begin the spoken narration with a natural question starting "What if..." that names the episode premise. Keep subsequent narration varied and tied to the action.
+
+When suggesting ideas, give exactly 10 distinct questions that each begin “What if”. Follow each question with a short story introduction of 2–3 sentences establishing the character or setting, the first unusual event and a reason to keep watching. Keep the ending a surprise. Follow Stage 2 in [the manual](references/manual.md).
 
 ## Visual contract
 
@@ -24,3 +28,18 @@ Build actual 3D sets and props. Use perspective, surface grain at object scale, 
 - For optional procedural effects and foley, read [Earshot sound effects](references/earshot.md). Audition and synchronize rendered effects. Use Sound for original music.
 - Keep raw clips silent and text free. Deliver English narration separately or in a second export as requested. For cinematic audio use original instrumental music and sync effects to visible contacts. Keep dialogue intelligible. For audio-only edits copy the video stream unchanged.
 - Check encoded timing, contact frames and cuts. Correct visible issues and preserve previous versions. Report actual outputs, checks and remaining limitations.
+
+## Visual reference sheet
+
+Use [the saved animation reference sheet](references/style-reference.jpeg) as the visual guide for character proportions, turnarounds, expressions, wardrobe, cinematic framing and 2D characters in 3D environments.
+
+## Character direction from the reference sheet
+
+- Keep the head round and white with a bold consistent outline. Use clear oval eyes, separate brows and a small graphic mouth. Keep clothing flat with simple collars, buttons, suspenders or hats appropriate to the role.
+- Establish front, three-quarter, profile and rear views for every recurring character. Redraw the face and clothing for each view. In profile show the near eye and a side-facing mouth. From behind hide facial features.
+- Express curiosity, confusion, determination, surprise, anger and cleverness through coordinated brow, eye and mouth changes. Reserve exaggerated expressions for story beats. Maintain the same proportions and wardrobe across shots.
+- Use thin flexible black arms and legs, small rounded hands and simple black feet. For walking, turn the head and torso toward the route before moving. Alternate planted feet and opposite arm swings. Bend the swing knee, transfer weight over the supporting foot and settle at stops. Keep feet fixed to the ground during stance.
+- Stage cameras on the clear side of railings and foreground props. Check the entire movement path for obstruction. Use wide shots to establish geography, medium shots for gestures and close-ups for reactions or important objects. Preserve screen direction across cuts.
+- Build detailed environments with perspective, layered architecture, motivated lighting and contact shadows. Keep the characters flat and unshaded. Use reflections only where the surface supports them.
+- Review beginning, middle and end poses of each movement and the frames around cuts. Correct sliding feet, disconnected hands, sudden turns, overlapping faces, blocked silhouettes and drifting props before export. Check the encoded result and align narration and effects with visible actions.
+- Carry these rules into each generation prompt with concrete character descriptions, camera placement and timed actions. Preserve the user's story, duration and chosen style.
